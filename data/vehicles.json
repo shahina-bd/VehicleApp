@@ -1,0 +1,14 @@
+[
+    {
+        "name": "BMW",
+        "type": "Car",
+        "price": "12456789",
+        "image": "    https:\/\/images.pexels.com\/photos\/100650\/pexels-photo-100650.jpeg?cs=srgb&dl=pexels-mikebirdy-100650.jpg&fm=jpg"
+    },
+    {
+        "name": "Black Sport Bike",
+        "type": "Motorcycle",
+        "price": "1500",
+        "image": "https:\/\/t4.ftcdn.net\/jpg\/02\/34\/21\/83\/360_F_234218337_sHgFOGQlhXxhrtH1oBPfbvs4cfUm6Mqp.jpg"
+    }
+]
